@@ -1,0 +1,13 @@
+{
+  "_note": "Canned planner and critic output for the scripted backend. It tests the pipeline, not model reasoning.",
+  "are heat pumps worth it in a cold climate?": {
+    "sub_questions": [
+      "How efficient are heat pumps at very cold temperatures?",
+      "What do heat pumps cost to install and run compared with a gas furnace?",
+      "What rebates or tax credits reduce heat pump costs?"
+    ],
+    "critic_gaps": [
+      "What maintenance do heat pumps need in snowy climates?"
+    ]
+  }
+}

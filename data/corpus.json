@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://energy-lab.example.org/cold-climate-heat-pumps",
+    "title": "Cold-climate heat pump field study",
+    "text": "In a two-winter field study, cold-climate heat pumps kept a coefficient of performance (COP) above 1.8 at outdoor temperatures of -15 C. Efficiency falls as temperatures drop, but at a COP of 1.8 a heat pump still delivers 1.8 units of heat per unit of electricity. Below about -25 C most units in the study switched to backup resistance heat. Homes with good insulation needed backup heat far less often."
+  },
+  {
+    "url": "https://home-costs.example.org/heat-pump-vs-furnace",
+    "title": "Heat pump vs gas furnace: running costs",
+    "text": "Running costs depend mostly on local electricity and gas prices. In the regions surveyed, a heat pump cost 10 to 35 percent less to run per year than a gas furnace. Where electricity is expensive relative to gas, the furnace can be cheaper to run. Pairing a heat pump with rooftop solar lowered running costs further."
+  },
+  {
+    "url": "https://home-costs.example.org/install-prices",
+    "title": "What heat pump installation costs",
+    "text": "A whole-home air-source heat pump installation cost between 9,000 and 18,000 dollars in the survey. Ductless mini-split systems for a few rooms cost less, from about 4,000 dollars. Replacing an old gas furnace with a new gas furnace cost 4,000 to 7,000 dollars. Electrical panel upgrades can add 2,000 dollars or more to a heat pump install."
+  },
+  {
+    "url": "https://policy-desk.example.org/heat-pump-incentives",
+    "title": "Heat pump incentives and rebates",
+    "text": "Many utilities offer heat pump rebates of 1,000 to 3,000 dollars. Some national programs offer a tax credit of up to 30 percent of installation cost, with an annual cap. Income-qualified households may get larger point-of-sale rebates. Incentives change often, so buyers should check current rules before signing a contract."
+  },
+  {
+    "url": "https://hvac-guide.example.org/heat-pump-maintenance-snow",
+    "title": "Heat pump maintenance in snowy climates",
+    "text": "Outdoor heat pump units in snowy climates should be mounted on a stand above the expected snow line. Owners should keep snow and ice clear of the outdoor coil and the defrost drain. Frequent defrost cycles are normal in humid cold weather. An annual service check of refrigerant charge and filters keeps efficiency up."
+  },
+  {
+    "url": "https://hvac-guide.example.org/furnace-lifespan",
+    "title": "How long gas furnaces last",
+    "text": "A well-maintained gas furnace typically lasts 15 to 20 years. Annual inspection of the heat exchanger reduces carbon monoxide risk. Furnace efficiency ratings range from 80 to 98 percent AFUE."
+  },
+  {
+    "url": "https://garden-notes.example.org/winter-tomatoes",
+    "title": "Growing tomatoes indoors in winter",
+    "text": "Tomatoes grown indoors in winter need 14 hours of light a day. A south-facing window is rarely enough without a grow lamp."
+  }
+]
