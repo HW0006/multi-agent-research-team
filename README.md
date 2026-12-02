@@ -40,6 +40,20 @@ export ANTHROPIC_API_KEY=...                            # then a live run:
 ```
 If you get `No module named research_team` on macOS, prefix the commands with `PYTHONPATH=src`.
 
+## First live run (2026-12-02, `claude-opus-5-5`)
+Question: *What changed in EU AI Act enforcement in 2026?*
+
+| Time | Rounds | Researchers | Findings | Sources cited | Dropped as ungrounded | Estimated cost |
+|---|---|---|---|---|---|---|
+| 2 min 4 s | 2 | 4, then 2 more the critic asked for | 30 | 24 | 0 | $1.24 |
+
+Spot check of 8 of the 24 cited pages against the report:
+- **6 supported** the details checked (dates, fine amounts, the list of national authorities, the first harmonised standard).
+- **1 couldn't be checked** because the site blocked the script (HTTP 403).
+- **1 showed a miss.** The report gives 14 October 2026 for the AI Office's first information requests and calls the chronology unclear. The Matheson article it cites says they were issued on 29 August; 14 October is when they were announced. The critic noticed the conflict, but the date never made it into the findings, and the writer sees only findings.
+
+The grounding check can't catch that kind of miss, because the cited page was real and had been seen.
+
 ## Layout
 | File | What it is |
 |---|---|
@@ -55,6 +69,6 @@ If you get `No module named research_team` on macOS, prefix the commands with `P
 - **Hosted alternative.** Anthropic's Managed Agents can run a lead agent with worker subagents for you (hosted loop and sandbox, beta, billed per session). This repo hosts the loop itself so every step is visible and testable offline.
 
 ## Limits
-- The live `claude` backend has not been run against the real API yet. Its loop and parsing are tested only against a fake client.
+- The live `claude` backend has been run on one question so far (see above). There is no spending cap per run.
 - The grounding check proves a URL was *seen*, not that the page supports the claim. A next step would be a verifier agent that rereads the quote against the fetched page.
 - The cost figure is an estimate based on list prices ($4/$20 per M tokens, $10 per 1,000 searches). Fetched page tokens count as input.
